@@ -181,7 +181,7 @@ def thesis():
 def meritocracy():
     """Quality alone explains 7 to 18% of the differences in engagement: 100 dots, 7 full and 11 more for the range."""
     pic = project("Do algorithms reward the best content?",
-                  ["Mostly not. I simulated 10,000 users: quality alone", "explains 7 to 18% of engagement. Letting people tune",
+                  ["Hard to prove. I simulated 10,000 users: quality alone", "explains 7 to 18% of engagement. Letting people tune",
                    "their own feed matched it to quality 27% better."])
     step = 20.4
     for i in range(100):
@@ -238,8 +238,8 @@ def hq():
            "@keyframes blush{0%,49%{opacity:1}50%,100%{opacity:0}}"
            f".p{{animation:pass {lap}s linear infinite}}.b{{animation:back {lap}s linear infinite}}.w{{animation:blush {lap}s linear infinite}}")
     pic = project("HQ, my own multi-agent system",
-                  ["AI agents plan, write and ship their own software.", "None checks its own work: a second agent reviews each",
-                   "change, and nearly 1 in 4 goes back."], css)
+                  ["AI agents plan, write and ship their own software.", "By default a second agent reviews each change,",
+                   "and nearly 1 in 4 goes back."], css)
     pic.add(f'<path class="s-ink" stroke-width="2" d="M{gate} 22V178"/>')
     pic.text(gate, 12, "the reviewer", 13, 700, "ink", "middle")
     pic.text(0, 44, "written by one agent", 13, 400, "dim")
